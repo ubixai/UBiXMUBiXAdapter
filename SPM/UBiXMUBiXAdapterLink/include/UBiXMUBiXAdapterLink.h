@@ -1,0 +1,1 @@
+void UBiXMUBiXAdapterLinkAnchor(void);
