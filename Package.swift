@@ -19,11 +19,11 @@ let package = Package(
     dependencies: [
         .package(
             url: "https://github.com/ubixai/UBiXAdSDK.git",
-            from: "2.12.2"
+            exact: "2.12.2"
         ),
         .package(
             url: "https://github.com/ubixai/UBiXMediationSDK.git",
-            from: "2.13.3"
+            exact: "2.13.3"
         ),
     ],
     targets: [
